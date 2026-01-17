@@ -1,0 +1,7 @@
+<%@ page contentType="text/html; charset=UTF-8" pageEncoding="UTF-8" %>
+<footer class="sfc-footer" role="contentinfo">
+  <div class="sfc-footer__inner">
+    <p>© <%= java.time.Year.now() %> Santos Futebol Clube — Projeto acadêmico</p>
+    <p class="muted">“SANTOS FUTEBOL CLUBE O MAIOR TIME DO MUNDO.”</p>
+  </div>
+</footer>
